@@ -1,11 +1,22 @@
-<h1>😎Oi, eu sou o Rafael Barros !</h1> 
+<h1>👋 Hello, I'm Rafael Barros</h1>
 
-Olá, sou estudante do curso de Sistemas de informação - Campus Arapiraca, sou apaixonado por desenvolver em Front-end atualmente no Brazil.
+**Full-Stack Developer** | React • Next.js • TypeScript • React Native
 
-- 🌱 Atualmente estou aprendendo Back-end.
-- 👯 Pretendo colaborar mais em projetos no Github
-- 💬 Pergunte-me sobre qualquer coisa [Aqui](mailto:rafaelbarros.contact@gmail.com)
-- 📫 Como me contactar: [Aqui](https://api.whatsapp.com/send?phone=5582999774488&text=Olá,%20Rafael,%20tudo%20bem?)<br>
+Desenvolvedor Full-Stack com 5+ anos de experiência, especializado em criar soluções web modernas e escaláveis. Atualmente trabalho no DIT-IFAL liderando projetos front-end e estudando Sistemas de Informação.
+
+🚀 **Principais expertise:**
+- Frontend: React, Next.js, TypeScript, Tailwind CSS
+- Mobile: React Native, Flutter
+- Backend: Node.js, Nest.js, Prisma
+- Cloud: AWS, Firebase, Vercel
+
+💼 **Atualmente:**
+- Desenvolvedor Front-end no DIT-IFAL
+- Estudante de Sistemas de Informação
+- Contribuindo para projetos open source
+  
+📫 **Vamos conversar:**
+[Email](mailto:rafaelbarros.contact@gmail.com) • [LinkedIn](seu-linkedin) • [WhatsApp](https://api.whatsapp.com/send?phone=5582999774488&text=Olá,%20Rafael!)
 
 <div>
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rafaelbarross&show_icons=true&theme=tokyonight&card_width=100&border_color=1A1B27&border_radius=10&rank_icon=github" alt="Rafael GitHub stats"> 
