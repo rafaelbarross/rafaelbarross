@@ -1,21 +1,21 @@
 <h1>👋 Hello, I'm Rafael Barros</h1>
 
-**Full-Stack Developer** | React • Next.js • TypeScript • React Native
+**Full-Stack Developer** | React • Next.js • TypeScript • React Native • Node.js
 
-Desenvolvedor Full-Stack com 5+ anos de experiência, especializado em criar soluções web modernas e escaláveis. Atualmente trabalho no DIT-IFAL liderando projetos front-end e estudando Sistemas de Informação.
+Full-Stack Developer with over 5 years of experience, specializing in creating modern and scalable web solutions. I currently work at DIT-IFAL leading front-end projects and studying Information Systems.
 
-🚀 **Principais expertise:**
+🚀 **Key expertise:**
 - Frontend: React, Next.js, TypeScript, Tailwind CSS
 - Mobile: React Native, Flutter
 - Backend: Node.js, Nest.js, Prisma
 - Cloud: AWS, Firebase, Vercel
 
-💼 **Atualmente:**
-- Desenvolvedor Front-end no DIT-IFAL
-- Estudante de Sistemas de Informação
-- Contribuindo para projetos open source
+💼 **Currently:**
+- Front-end Developer at DIT-IFAL
+- Information Systems Student
+- Contributing to open source projects
   
-📫 **Vamos conversar:**
+📫 **Let's talk:**
 [Email](mailto:rafaelbarros.contact@gmail.com) • [LinkedIn](seu-linkedin) • [WhatsApp](https://api.whatsapp.com/send?phone=5582999774488&text=Olá,%20Rafael!)
 
 <div>
@@ -37,7 +37,8 @@ Desenvolvedor Full-Stack com 5+ anos de experiência, especializado em criar sol
 <img height="30" width="40" align="center" alt="Swagger" src="https://github.com/devicons/devicon/blob/master/icons/swagger/swagger-original.svg" height="30" width="40" align="center"/>
 <img height="30" width="40" align="center" alt="Google Cloud" src="https://github.com/devicons/devicon/blob/master/icons/googlecloud/googlecloud-original.svg" height="30" width="40" align="center"/>
 <img height="30" width="40" align="center" alt="Firebase" src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-original.svg" height="30" width="40" align="center"/>
-
+<img height="30" width="40" align="center" alt="AWS" src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="30" width="40" align="center"/>
+<img height="30" width="40" align="center" alt="Nest.js" src="https://github.com/devicons/devicon/blob/master/icons/nestjs/nestjs-original.svg" height="30" width="40" align="center"/>
 </div>
 
 <h3>Programming Languages</h3>
