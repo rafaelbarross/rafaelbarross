@@ -24,12 +24,12 @@ Software engineer with 4+ years of experience building web and mobile products, 
 
 **Frontend Developer (Internship) · DIT, Instituto Federal de Alagoas** · Mar 2023 – Nov 2026
 - Led frontend development of institutional web applications with React, Next.js and TypeScript, and helped modernize the team's stack.
-- Primary frontend developer of [PreparaFlix](https://preparaflix.com.br), an exam-prep platform with video lessons, mock tests, quizzes and leaderboards.
 
 ## Selected Projects
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| **PreparaFlix** · [Live](https://preparaflix.com.br) | Exam-prep platform with video lessons, mock tests, quizzes and leaderboards, built as an IFAL Campus Arapiraca extension project | Next.js, TypeScript, TanStack Query |
 | **Live van tracking** (private) | Schedules, live GPS tracking, driver and admin portals, and digital signage for intercity vans | Next.js, Convex, MapLibre, Vitest |
 | **Multiplayer 8-ball** (private) | Browser pool for up to four players on a server-authoritative physics engine | TypeScript, Colyseus, Babylon.js |
 | **Digital loyalty card** (private) | QR-based loyalty program with customer, cashier and owner interfaces | Next.js, Convex, Playwright |
