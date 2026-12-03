@@ -1,66 +1,52 @@
-<h1>👋 Hello, I'm Rafael Barros</h1>
+# Rafael Barros
 
-**Full-Stack Developer** | React • Next.js • TypeScript • React Native • Node.js
+**Software Engineer** · TypeScript · React / Next.js · React Native · Node.js
 
-Full-Stack Developer with over 5 years of experience, specializing in creating modern and scalable web solutions. I currently work at DIT-IFAL leading front-end projects and studying Information Systems.
+Software engineer with 4+ years of experience building web and mobile products, from data models and APIs to polished interfaces. I focus on clean architecture, component-driven design and testing, and I take features from concept to production.
 
-🚀 **Key expertise:**
-- Frontend: React, Next.js, TypeScript, Tailwind CSS
-- Mobile: React Native, Flutter
-- Backend: Node.js, Nest.js, Prisma
-- Cloud: AWS, Firebase, Vercel
+📍 Alagoas, Brazil (UTC−3)
 
-💼 **Currently:**
-- Front-end Developer at DIT-IFAL
-- Information Systems Student
-- Contributing to open source projects
-  
-📫 **Let's talk:**
-[Email](mailto:rafaelbarros.contact@gmail.com) • [LinkedIn](seu-linkedin) • [WhatsApp](https://api.whatsapp.com/send?phone=5582999774488&text=Olá,%20Rafael!)
+[Portfolio](https://rafaelbarros.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rafaellbarros) · [Email](mailto:rafaelbarros.contact@gmail.com)
 
-<div>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rafaelbarross&show_icons=true&theme=tokyonight&card_width=100&border_color=1A1B27&border_radius=10&rank_icon=github" alt="Rafael GitHub stats"> 
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaelbarross&layout=compact&theme=tokyonight&langs_count=6&border_color=1A1B27&border_radius=10&card_width=100" alt="Top Langs">
-</div>
+## Experience
 
-<h3>Skills</h3>
-<div style="display: inline_block; margin-bottom: 15px; margin-top: -px;">
-<img height="30" width="40" align="center" alt="React" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/react/react-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Vercel" src="https://github.com/devicons/devicon/blob/master/icons/vercel/vercel-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Next.js" src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Flutter" src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Figma" src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Swiper" src="https://github.com/devicons/devicon/blob/master/icons/swiper/swiper-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Tailwind CSS" src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Axios" src="https://github.com/devicons/devicon/blob/master/icons/axios/axios-plain.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Node.js" src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Swagger" src="https://github.com/devicons/devicon/blob/master/icons/swagger/swagger-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Google Cloud" src="https://github.com/devicons/devicon/blob/master/icons/googlecloud/googlecloud-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Firebase" src="https://github.com/devicons/devicon/blob/master/icons/firebase/firebase-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="AWS" src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Nest.js" src="https://github.com/devicons/devicon/blob/master/icons/nestjs/nestjs-original.svg" height="30" width="40" align="center"/>
-</div>
+**Full-Stack Developer (Contract) · Fábrica de Heróis** · Apr 2025 – Present
+- Rebuilt the student training experience as a native iOS and Android app with React Native and Expo: offline-first storage in SQLite, a background sync queue, local notifications and error monitoring.
+- Build and maintain the Next.js admin platform for training management, following Clean Architecture and domain-driven design.
+- Introduced Playwright end-to-end testing on the admin platform, running 24 passing tests in about two minutes in CI.
 
-<h3>Programming Languages</h3>
-<div style="display: inline_block; margin-bottom: 15px; margin-top: -px;">
-      <img height="30" width="40" align="center" alt="JavaScript" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/javascript/javascript-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="TypeScript" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="HTML5" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="CSS3" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Dart" src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Python" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/python/python-original.svg" height="30" width="40" align="center"/>
-<img height="30" width="40" align="center" alt="Java" src="https://raw.githubusercontent.com/devicons/devicon/1119b9f84c0290e0f0b38982099a2bd027a48bf1/icons/java/java-original.svg" height="30" width="40" align="center"/>
-</div>
+**Full-Stack Developer (Internship) · Centro de Inovação Edge** · Feb 2026 – Nov 2026
+- Delivered features end to end for R&D products: backend APIs with NestJS and PostgreSQL, and web interfaces with React.
 
+**Frontend Engineer (Contract) · Nex Tecnologia** · Aug 2025 – Nov 2026
+- Primary frontend contributor to [Arena Clash](https://arenaclash.com.br), a gaming platform built with Next.js, TypeScript and TanStack Query.
+- Shaped the frontend architecture and component design, and raised code quality through reviews and shared standards.
 
-#
+**Frontend Developer (Internship) · DIT, Instituto Federal de Alagoas** · Mar 2023 – Nov 2026
+- Led frontend development of institutional web applications with React, Next.js and TypeScript, and helped modernize the team's stack.
+- Primary frontend developer of [PreparaFlix](https://preparaflix.com.br), an exam-prep platform with video lessons, mock tests, quizzes and leaderboards.
 
-<div>
+## Selected Projects
 
-[![Instagram](https://raw.githubusercontent.com/rafaelbarross/rafaelbarross/35f33adcc0339a0ad381af70042f9e5429226baa/contact-readme/Instagram.svg)](https://www.instagram.com/rafael.barros20/)
-[![Twitter](https://raw.githubusercontent.com/rafaelbarross/rafaelbarross/35f33adcc0339a0ad381af70042f9e5429226baa/contact-readme/Twitter.svg)]()
-[![Discord](https://raw.githubusercontent.com/rafaelbarross/rafaelbarross/35f33adcc0339a0ad381af70042f9e5429226baa/contact-readme/Discord.svg)](https://discord.com/channels/@me)
-[![E-mail](https://raw.githubusercontent.com/rafaelbarross/rafaelbarross/35f33adcc0339a0ad381af70042f9e5429226baa/contact-readme/Gmail.svg)](mailto:rafaelbarros.contact@gmail.com)
-[![LinkedIn](https://raw.githubusercontent.com/rafaelbarross/rafaelbarross/35f33adcc0339a0ad381af70042f9e5429226baa/contact-readme/Linkedin.svg)](https://www.linkedin.com/in/rafael-barros-949749263/)
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **Live van tracking** (private) | Schedules, live GPS tracking, driver and admin portals, and digital signage for intercity vans | Next.js, Convex, MapLibre, Vitest |
+| **Multiplayer 8-ball** (private) | Browser pool for up to four players on a server-authoritative physics engine | TypeScript, Colyseus, Babylon.js |
+| **Digital loyalty card** (private) | QR-based loyalty program with customer, cashier and owner interfaces | Next.js, Convex, Playwright |
+| **[English Learning AI](https://github.com/rafaelbarross/english-learn-AI)** · [Live](https://english-ai.vercel.app) | English practice with quizzes, chat and text correction | Next.js, TypeScript, Google Generative AI |
 
-</div>
+## Tech Stack
+
+| Area | Tools |
+| --- | --- |
+| **Languages** | TypeScript, JavaScript, SQL |
+| **Frontend** | React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, Zod |
+| **Mobile** | React Native, Expo (EAS Build, EAS Update) |
+| **Backend** | Node.js, NestJS, Prisma, PostgreSQL, Convex, WebSockets |
+| **Quality** | Vitest, Jest, Playwright, Maestro, Sentry |
+| **Delivery** | Docker, GitHub Actions, Vercel |
+
+## Education
+
+- **B.S. in Information Systems**, Instituto Federal de Alagoas (IFAL), 2025 – 2029 (expected)
+- **Technical Degree in Computing**, Instituto Federal de Alagoas (IFAL), 2021 – 2023
